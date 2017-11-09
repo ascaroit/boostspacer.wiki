@@ -4,15 +4,14 @@ Integrate Bootspacer in Bootstrap to develop responsive web sites faster.
 Manage space between the elements of your page.
 Control padding and margin for each breakpoint, scaling automatically:
 
-<code>
-<section class="air">
-<div class="container">
-<div class="row">
-<div class="col-lg-12">
-<div class="space-50-top"><h1>Hey there!</h1></div>
-...
 
-</code>
+`<section class="air">`
+`<div class="container">`
+`<div class="row">`
+`<div class="col-lg-12">`
+`<div class="space-50-top"><h1>Hey there!</h1></div>`
+`...`
+
 
 
 LG Breakpoint
