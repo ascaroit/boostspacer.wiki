@@ -1,5 +1,5 @@
 
-Integrate Bootspacer with <a href="http://getbootstrap.com/">Bootstrap</a> to develop responsive pages faster.
+Integrate Bootspacer with <a href="http://getbootstrap.com/" target="_blank">Bootstrap</a> to develop responsive pages faster.
 
 Manage space between the elements of your page.
 Control padding and margin for each breakpoint, scaling automatically:
